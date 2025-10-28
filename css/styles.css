@@ -1,0 +1,33 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #0d0e12;
+  color: #e5e7eb;
+}
+
+.text-accent {
+  color: #3b82f6;
+}
+
+.bg-card {
+  background-color: #1a1c22;
+}
+
+.scroll-mt-24 {
+  scroll-margin-top: 6rem;
+}
+
+/* Reusable Button Styles */
+.btn-primary {
+  @apply px-8 py-3 bg-accent text-white font-semibold rounded-full hover:bg-blue-700 transition duration-300 shadow-lg shadow-accent/50;
+}
+
+.btn-secondary {
+  @apply px-8 py-3 bg-gray-700 text-gray-200 font-semibold rounded-full hover:bg-gray-600 transition duration-300;
+}
+
+/* Navigation links */
+.nav-link {
+  @apply text-gray-300 hover:text-accent font-medium transition duration-300;
+}
